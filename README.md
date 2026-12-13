@@ -33,5 +33,5 @@ This repo covers a wide range of essential Python concepts:
 
 ### Connect With Me
 
-Got feedback, questions, or want to collaborate? Find me on LinkedIn and let’s talk Python!
+Got feedback, questions, or want to collaborate? Find me on LinkedIn and let’s talk Python Programming!
 
